@@ -1,6 +1,6 @@
 cask "scurry" do
-  version "2.5.0"
-  sha256 "966f3730f08933ffee4b08a2d4370298661bb8be9dd90294015b95f289d2c406"
+  version "2.5.1"
+  sha256 "298f2b56a783caf25d2c8cc8cf690c8f8933647ab90c4baebf9fb8fae255d6a2"
 
   url "https://github.com/Vijayrajdev/Scurry/releases/download/v#{version}/Scurry.zip"
   name "Scurry"
